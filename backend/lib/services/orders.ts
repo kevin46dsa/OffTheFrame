@@ -7,7 +7,7 @@ export function createOrdersService(
   scope: Construct,
 ) {
   const fn = new NodejsFunction(scope, 'OrdersLambda', {
-    runtime: lambda.Runtime.NODEJS_18_X,
+    runtime: lambda.Runtime.NODEJS_24_X,
     entry: path.join(__dirname, '../../lambda/orders.ts'),
     handler: 'handler',
   })
