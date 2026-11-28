@@ -7,7 +7,7 @@ export function createProductsService(
   scope: Construct,
 ) {
   const fn = new NodejsFunction(scope, 'ProductsLambda', {
-    runtime: lambda.Runtime.NODEJS_18_X,
+    runtime: lambda.Runtime.NODEJS_24_X,
     entry: path.join(__dirname, '../../lambda/products.ts'),
     handler: 'handler',
   })
